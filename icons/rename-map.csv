@@ -1,0 +1,79 @@
+original name,new name
+"Type=Alert, State=Enabled.svg",alert-enabled.svg
+"Type=Alert, State=Selected.svg",alert-selected.svg
+"Type=Analytics, State=Enabled.svg",analytics-enabled.svg
+"Type=Analytics, State=Selected.svg",analytics-selected.svg
+"Type=Audit, State=Enabled.svg",audit-enabled.svg
+"Type=Audit, State=Selected.svg",audit-selected.svg
+"Type=Bids, State=Enabled.svg",bids-enabled.svg
+"Type=Bids, State=Selected.svg",bids-selected.svg
+"Type=Billing, State=Enabled.svg",billing-enabled.svg
+"Type=Billing, State=Selected.svg",billing-selected.svg
+"Type=Branches, State=Enabled.svg",branches-enabled.svg
+"Type=Branches, State=Selected.svg",branches-selected.svg
+"Type=Broker, State=Enabled.svg",broker-enabled.svg
+"Type=Broker, State=Selected.svg",broker-selected.svg
+"Type=Consignee, State=Enabled.svg",consignee-enabled.svg
+"Type=Consignee, State=Selected.svg",consignee-selected.svg
+"Type=Consigner, State=Enabled.svg",consigner-enabled.svg
+"Type=Consigner, State=Selected.svg",consigner-selected.svg
+"Type=Customer Requests, State=Enabled.svg",customer-requests-enabled.svg
+"Type=Customer Requests, State=Selected.svg",customer-requests-selected.svg
+"Type=Cycles, State=Enabled.svg",cycles-enabled.svg
+"Type=Cycles, State=Selected.svg",cycles-selected.svg
+"Type=Dashboard, State=Enabled.svg",dashboard-enabled.svg
+"Type=Dashboard, State=Selected.svg",dashboard-selected.svg
+"Type=Department, State=Enabled.svg",department-enabled.svg
+"Type=Department, State=Selected.svg",department-selected.svg
+"Type=Driver, State=Enabled.svg",driver-enabled.svg
+"Type=Driver, State=Selected.svg",driver-selected.svg
+"Type=ERP Data, State=Enabled.svg",erp-data-enabled.svg
+"Type=ERP Data, State=Selected.svg",erp-data-selected.svg
+"Type=Fleet, State=Enabled.svg",fleet-enabled.svg
+"Type=Fleet, State=Selected.svg",fleet-selected.svg
+"Type=Fuel Stations, State=Enabled.svg",fuel-stations-enabled.svg
+"Type=Fuel Stations, State=Selected.svg",fuel-stations-selected.svg
+"Type=Invite team, State=Enabled.svg",invite-team-enabled.svg
+"Type=Invite team, State=Selected.svg",invite-team-selected.svg
+"Type=Label, State=Enabled.svg",label-enabled.svg
+"Type=Label, State=Selected.svg",label-selected.svg
+"Type=Lanes, State=Enabled.svg",lanes-enabled.svg
+"Type=Lanes, State=Selected.svg",lanes-selected.svg
+"Type=Learnings, State=Enabled.svg",learnings-enabled.svg
+"Type=Learnings, State=Selected.svg",learnings-selected.svg
+"Type=Live Shipment, State=Enabled.svg",live-shipment-enabled.svg
+"Type=Live Shipment, State=Selected.svg",live-shipment-selected.svg
+"Type=Masters, State=Enabled.svg",masters-enabled.svg
+"Type=Masters, State=Selected.svg",masters-selected.svg
+"Type=Modules, State=Enabled.svg",modules-enabled.svg
+"Type=Modules, State=Selected.svg",modules-selected.svg
+"Type=Orders, State=Enabled.svg",orders-enabled.svg
+"Type=Orders, State=Selected.svg",orders-selected.svg
+"Type=Organization, State=Enabled.svg",organization-enabled.svg
+"Type=Organization, State=Selected.svg",organization-selected.svg
+"Type=Photos, State=Enabled.svg",photos-enabled.svg
+"Type=Photos, State=Selected.svg",photos-selected.svg
+"Type=Profile, State=Enabled.svg",profile-enabled.svg
+"Type=Profile, State=Selected.svg",profile-selected.svg
+"Type=Projects, State=Enabled.svg",projects-enabled.svg
+"Type=Projects, State=Selected.svg",projects-selected.svg
+"Type=Refer and earn, State=Enabled.svg",refer-and-earn-enabled.svg
+"Type=Refer and earn, State=Selected.svg",refer-and-earn-selected.svg
+"Type=Region, State=Enabled.svg",region-enabled.svg
+"Type=Region, State=Selected.svg",region-selected.svg
+"Type=Reported Vehicles, State=Enabled.svg",reported-vehicles-enabled.svg
+"Type=Reported Vehicles, State=Selected.svg",reported-vehicles-selected.svg
+"Type=Resources, State=Enabled.svg",resources-enabled.svg
+"Type=Resources, State=Selected.svg",resources-selected.svg
+"Type=Roles, State=Enabled.svg",roles-enabled.svg
+"Type=Roles, State=Selected.svg",roles-selected.svg
+"Type=Security, State=Enabled.svg",security-enabled.svg
+"Type=Security, State=Selected.svg",security-selected.svg
+"Type=Teams, State=Enabled.svg",teams-enabled.svg
+"Type=Teams, State=Selected.svg",teams-selected.svg
+"Type=Trips, State=Enabled.svg",trips-enabled.svg
+"Type=Trips, State=Selected.svg",trips-selected.svg
+"Type=User, State=Enabled.svg",user-enabled.svg
+"Type=User, State=Selected.svg",user-selected.svg
+"Type=Vehicles, State=Enabled.svg",vehicles-enabled.svg
+"Type=Vehicles, State=Selected.svg",vehicles-selected.svg

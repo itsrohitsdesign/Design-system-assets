@@ -1,0 +1,15 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 8.5V12M12 12H17.5V15.5M12 12H6.5V15.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#8C8C8C"/>
+<mask id="stroke0_297_16698" fill="white">
+<path d="M16 3C16.5523 3 17 3.44772 17 4L17 8C17 8.55229 16.5523 9 16 9L8 9C7.44772 9 7 8.55228 7 8L7 4C7 3.44772 7.44771 3 8 3L16 3Z"/>
+</mask>
+<rect x="7" y="3" width="10" height="6" rx="1" stroke-width="3" stroke="#8C8C8C" mask="url(#stroke0_297_16698)"/>
+<mask id="stroke1_297_16698" fill="white">
+<path d="M21 15C21.5523 15 22 15.4477 22 16L22 20C22 20.5523 21.5523 21 21 21L14 21C13.4477 21 13 20.5523 13 20L13 16C13 15.4477 13.4477 15 14 15L21 15Z"/>
+</mask>
+<rect x="13" y="15" width="9" height="6" rx="1" stroke-width="3" stroke="#8C8C8C" mask="url(#stroke1_297_16698)"/>
+<mask id="stroke2_297_16698" fill="white">
+<path d="M10 15C10.5523 15 11 15.4477 11 16L11 20C11 20.5523 10.5523 21 10 21L3 21C2.44771 21 2 20.5523 2 20L2 16C2 15.4477 2.44771 15 3 15L10 15Z"/>
+</mask>
+<rect x="2" y="15" width="9" height="6" rx="1" stroke-width="3" stroke="#8C8C8C" mask="url(#stroke2_297_16698)"/>
+</svg>
